@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Generated output
+/tmp/
+*.zip
+*.drl
+*.gtl
+*.gbl
+*.gto
+*.gts
+*.gbs
+*.gko
+*.gbo
+*.gtp
+
+# macOS
+.DS_Store
